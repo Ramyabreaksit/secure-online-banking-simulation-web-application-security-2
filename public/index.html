@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><title>SecureBank Simulation</title><link rel="stylesheet" href="style.css">
+<h1>SecureBank (Simulation)</h1><p id="msg"></p>
+<section id="authBox"><input id="email" placeholder="Email"><input id="password" type="password" placeholder="Password (8+)">
+<button id="register">Register</button><button id="login">Login</button><br><input id="otp" placeholder="Login OTP"><button id="verify">Verify</button></section>
+<div id="dash" hidden><section><h2 id="balance"></h2><button id="logout">Logout</button></section>
+<section><h2>Transfer</h2><input id="to" placeholder="Receiver email"><input id="amount" type="number" placeholder="Amount"><input id="note" placeholder="Note"><button id="transfer">Send OTP</button><br>
+<input id="txotp" placeholder="Transfer OTP"><button id="confirm">Confirm</button></section>
+<section><h2>History</h2><ul id="history"></ul></section></div>
+<script src="app.js"></script>
